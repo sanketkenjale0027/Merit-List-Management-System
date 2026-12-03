@@ -54,8 +54,6 @@ The application uses Firebase Authentication for login and Cloud Firestore for s
 
 ## 📂 Project Structure
 
-## 📂 Project Structure
-
 ```text
 Merit-List-Management-System/
 │
@@ -76,7 +74,7 @@ Merit-List-Management-System/
 ├── tailwind.config.js
 ├── tsconfig.json
 └── README.md
-
+```
 
 ## 🗄️ Database
 
@@ -110,15 +108,21 @@ Additional collections are used by the application for other academic informatio
 
 ### Step 1: Clone the Repository
 
-    git clone YOUR_GITHUB_REPOSITORY_URL
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
 
 ### Step 2: Navigate to the Project Folder
 
-    cd YOUR_PROJECT_FOLDER
+```bash
+cd YOUR_PROJECT_FOLDER
+```
 
 ### Step 3: Install Dependencies
 
-    npm install
+```bash
+npm install
+```
 
 ### Step 4: Configure Firebase
 
@@ -132,11 +136,15 @@ Use your own Firebase configuration. Never publish passwords, service account cr
 
 ### Step 5: Run the Application
 
-    npm run dev
+```bash
+npm run dev
+```
 
 Open your browser and navigate to:
 
-    http://localhost:5173
+```text
+http://localhost:5173
+```
 
 ## 📊 Project Objective
 

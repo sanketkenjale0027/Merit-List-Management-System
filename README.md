@@ -54,13 +54,14 @@ The application uses Firebase Authentication for login and Cloud Firestore for s
 
 ## 📂 Project Structure
 
+## 📂 Project Structure
+
+```text
 Merit-List-Management-System/
 │
 ├── src/
 │   ├── components/
-│   │   ├── Dashboard.tsx
-│   │   └── Other application components
-│   │
+│   │   └── Dashboard.tsx
 │   ├── contexts/
 │   ├── types/
 │   ├── firebase.ts

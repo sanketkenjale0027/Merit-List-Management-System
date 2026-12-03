@@ -77,6 +77,7 @@ Merit-List-Management-System/
 ├── tsconfig.json
 └── README.md
 
+
 ## 🗄️ Database
 
 The application uses Firebase Cloud Firestore.

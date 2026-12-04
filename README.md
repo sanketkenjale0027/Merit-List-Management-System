@@ -284,5 +284,16 @@ For support and questions:
 - Review Firebase documentation
 
 ---
+## 👨‍💻 Author
+
+**Sanket Kenjale**
+
+B.Sc. IT Graduate | Aspiring Data Analyst
+
+Skills: React | TypeScript | JavaScript | Firebase | HTML | CSS | SQL | Power BI
+
+Developed as a Web-Based Merit List Management System to simplify student record management, marks entry, and merit list generation.
+
+If you find this project interesting, feel free to explore the repository!
 
 **Built with ❤️ using React, TypeScript, Vite, and Firebase**

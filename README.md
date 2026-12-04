@@ -159,6 +159,17 @@ The system uses Firebase Authentication.
 
 ![Dashboard Preview](snapshot%20of%20the%20Dashboard.png)
 
+## 👨‍🎓 Student Management Preview
+
+![Student Management](snapshot%20of%20the%20Students.png)
+
+## 📝 Marks Entry Preview
+
+![Marks Entry](snapshot%20of%20the%20Marks_Entry.png)
+
+## 🏆 Merit List Preview
+
+![Merit List](snapshot%20of%20the%20Merit_List.png)
 
 ## 🛠️ Development
 

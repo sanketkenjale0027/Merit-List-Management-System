@@ -31,6 +31,24 @@ A modern, responsive web application for managing student records, marks entry, 
 - **Toast Notifications**: Real-time user feedback system
 - **Responsive Design**: Mobile-first approach with Tailwind CSS
 
+## 📷 Dashboard Preview
+### 📊 Dashboard Preview
+
+![Dashboard Preview](snapshot%20of%20the%20Dashboard.png)
+
+### 👨‍🎓 Student Management Preview
+
+![Student Management](snapshot%20of%20the%20Students.png)
+
+### 📝 Marks Entry Preview
+
+![Marks Entry](snapshot%20of%20the%20Marks_Entry.png)
+
+### 🏆 Merit List Preview
+
+![Merit List](snapshot%20of%20the%20Merit_List.png)
+
+
 ## 🚀 Quick Start
 
 ### Prerequisites
@@ -154,22 +172,6 @@ The system uses Firebase Authentication.
 - Filter by semester, percentage range, or search
 - Export to PDF or Excel format
 - View top performers
-
-## 📊 Dashboard Preview
-
-![Dashboard Preview](snapshot%20of%20the%20Dashboard.png)
-
-## 👨‍🎓 Student Management Preview
-
-![Student Management](snapshot%20of%20the%20Students.png)
-
-## 📝 Marks Entry Preview
-
-![Marks Entry](snapshot%20of%20the%20Marks_Entry.png)
-
-## 🏆 Merit List Preview
-
-![Merit List](snapshot%20of%20the%20Merit_List.png)
 
 ## 🛠️ Development
 

@@ -155,6 +155,11 @@ The system uses Firebase Authentication.
 - Export to PDF or Excel format
 - View top performers
 
+## 📊 Dashboard Preview
+
+![Dashboard Preview](snapshot%20of%20the%20Dashboard.png)
+
+
 ## 🛠️ Development
 
 ### Project Structure
